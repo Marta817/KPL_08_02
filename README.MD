@@ -1,1 +1,1 @@
-#Belajar di kelas Konstruksi Perangkat Lunak SE-08-02  
+# Belajar GIT sangat menyenangkan
